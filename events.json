@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "id": "winter_2026",
+      "title": "Зимний фестиваль",
+      "emoji": "❄️",
+      "description": "Соберите зимние коллекции до конца праздников!",
+      "start": "2026-12-06",
+      "end": "2027-01-10",
+      "collectionIds": ["terminator_2"],
+      "dropMultiplier": 3,
+      "completionReward": 500,
+      "packPrice": 100
+    }
+  ]
+}
