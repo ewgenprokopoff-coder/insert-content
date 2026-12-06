@@ -7,7 +7,7 @@
       "description": "Соберите зимние коллекции до конца праздников!",
       "start": "2026-12-06",
       "end": "2027-01-10",
-      "collectionIds": ["Winter 2026"],
+      "collectionIds": ["terminator_2"],
       "dropMultiplier": 3,
       "completionReward": 500,
       "packPrice": 100
